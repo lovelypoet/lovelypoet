@@ -43,7 +43,8 @@ I'm **Duc Anh Nguyen** or I would rather go with the name **Bruce Nguyen** 🦇 
 
 - 🥇 **1st Prize** — APEC Innovation National Competition 2026.
 - 🏅 **Consolation Prize** — USTH Scientific Research Competition 2025.
-- 🏅 **Top 10 Teams** — USTH Innovation Competition 2026.
+- 🏅 **3rd Prize** — USTH Innovation Competition 2026.
+- 🏅 **Top 5 Excellent Teams** — USTH Innovation Competition 2026.
 - 🎖️ **Top 20 Teams** — TechXpro Challenge 2025, by VinTech.
 - 🎖️ **Top 30 Teams** — SIL Innovation Competition 2026, by Dai Nam University.
 - 📊 **Academic Excellence:** A grades in Computer Vision, Machine Learning, Deep Learning, NLP, and OOSAD; A+ in Computer Graphics, Graph Theory.
