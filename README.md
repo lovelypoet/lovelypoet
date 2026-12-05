@@ -54,7 +54,7 @@ I'm **Duc Anh Nguyen** or I would rather go with the name **Bruce Nguyen** 🦇 
 ## 🎓 Education
 
 **University of Science and Technology of Hanoi (USTH)**
-Bachelor of Engineering in Information and Communication Technology (ICT)
+Bachelor in Information and Communication Technology (ICT)
 
 - Focus areas: Machine Learning, Deep Learning, Computer Vision, Natural Language Processing.
 - Undergraduate thesis: Knowledge Distillation for Edge Device in PCB Defect Classification.
