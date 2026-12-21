@@ -2,7 +2,7 @@
 
 I'm **Duc Anh Nguyen** or rather go with the name **Bruce Nguyen** 🦇 — ML/AI engineer from Vietnam @🇻🇳
 
-🫪 Currently following **Anime, Marvel, DC Comics superhero and Disney Princesses** UwU
+🫪 Currently following **Anime, Marvel, DC Comic superheroes and Disney Princesses** UwU
 
 🎓 **Bachelor in Information and Communication Technology @ USTH**
 
