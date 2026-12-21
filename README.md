@@ -58,7 +58,7 @@ I'm **Duc Anh Nguyen** or I would rather go with the name **Bruce Nguyen** 🦇 
 **University of Science and Technology of Hanoi (USTH)**
 - Bachelor in Information and Communication Technology (ICT)
 
-- I'm not an A student, I'm proud to be an B+ student =))) 🦹‍♂️
+- I'm not an A student, I'm proud to be B+ student =))) 🦹‍♂️
 
 - Focus areas: Machine Learning, Deep Learning, Computer Vision, Natural Language Processing.
 - Undergraduate thesis: Knowledge Distillation for Edge Device in PCB Defect Classification.
@@ -68,7 +68,7 @@ I'm **Duc Anh Nguyen** or I would rather go with the name **Bruce Nguyen** 🦇 
 ## 🗣️ Languages
 
 - 🇻🇳 Vietnamese — Native
-- 🇬🇧 English — IELTS 6.5
+- 🇬🇧 English — IELTS 6.5 - Trying to do better haizz 😣
 - 🇫🇷 French — A2 (*Un petit peu !*)
 
 ---
