@@ -1,6 +1,7 @@
 # 👋 Hello there! Bonjour mon ami 🤟!!!
 
-I'm **Duc Anh Nguyen** or I would rather go with the name **Bruce Nguyen** 🦇 — ML/AI engineer from Vietnam 🇻🇳
+I'm **Duc Anh Nguyen** or rather go with the name **Bruce Nguyen** 🦇 — ML/AI engineer from Vietnam @🇻🇳
+Currently following **Anime, Marvel, DC Comics superhero and Disney Princesses** UwU
 
 🎓 **Bachelor in Information and Communication Technology @ USTH**
 
@@ -87,7 +88,7 @@ I'm **Duc Anh Nguyen** or I would rather go with the name **Bruce Nguyen** 🦇 
 
 I'm always open to discussing Machine Learning, Deep Learning, Computer Vision, Edge AI, and interesting engineering projects.
 
-If you're working on something exciting or looking for a passionate ML Engineer to collaborate with, feel free to reach out!
+If you're working on something exciting or looking for a passionate Engineer in AI fields to collaborate with, feel free to reach out!!!
 
 📧 **Email:** [ducanh3105.work@gmail.com](mailto:ducanh3105.work@gmail.com)
 
