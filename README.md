@@ -26,6 +26,8 @@ I'm **Duc Anh Nguyen** or I would rather go with the name **Bruce Nguyen** 🦇 
   - ⚡ **~22.5× faster inference** compared with the original baseline.
   - 🎯 **86.2% accuracy**, CV-verified, achieving a +7.4 percentage-point improvement over the no-KD baseline.
 - **Focus:** Model compression, inference optimization, and practical Edge AI deployment.
+- **Grade:** an A for a graduated thesis, well not bad i guess 🙉.
+
 
 ### 🥇 2. V-Hand 2.0 — Smart Sign Language Recognition Glove
 *[SilentVoix](https://github.com/lovelypoet/SilentVoix) | 1st Prize, APEC Innovation National Competition 2026*
