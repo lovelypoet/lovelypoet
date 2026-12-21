@@ -1,4 +1,4 @@
-# 👋 Hello there! Bonjour mon ami!
+# 👋 Hello there! Bonjour mon ami 🤟!!!
 
 I'm **Duc Anh Nguyen** or I would rather go with the name **Bruce Nguyen** 🦇 — ML/AI engineer from Vietnam 🇻🇳
 
