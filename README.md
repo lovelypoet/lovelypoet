@@ -93,6 +93,6 @@ If you're working on something exciting or looking for a passionate Engineer in 
 
 📧 **Email:** [ducanh3105.work@gmail.com](mailto:ducanh3105.work@gmail.com)
 
-🌐 **GitHub:** [@lovelypoet](https://github.com/lovelypoet)
+🌐 **My Linkedin:** [@lovelypoet](https://www.linkedin.com/in/kemchan3122/)
 
 **"Build things that work, understand why they work, and make them work better."** 🚀
